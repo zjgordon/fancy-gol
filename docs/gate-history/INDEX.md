@@ -1,6 +1,6 @@
 # Gate history
 
-Generated 2026-12-09 by `scripts/gate-history.mjs`. Do not hand-edit.
+Generated 2026-12-10 by `scripts/gate-history.mjs`. Do not hand-edit.
 Source of truth: [`records.jsonl`](./records.jsonl). Policy: `planning/README.md` §3.10.
 
 A task cites this file instead of pretending to run N CI jobs in-process:
@@ -16,13 +16,15 @@ Phase-branch dispatch samples prove the mechanism; they do not count toward the 
 
 | record-id | official (main) | all-branches | last official |
 |---|---:|---:|---|
-| `e2e-nonflake` | 85 | 86 | green 2026-12-09 |
-| `visual-nonflake` | 85 | 86 | green 2026-12-09 |
+| `e2e-nonflake` | 86 | 87 | green 2026-12-10 |
+| `visual-nonflake` | 86 | 87 | green 2026-12-10 |
 
 ## Log (newest first)
 
 | at | id | ok | branch | event | run |
 |---|---|---|---|---|---|
+| 2026-12-10T20:57:13.533Z | `visual-nonflake` | green | `main` | schedule | [48645331152](https://github.com/zjgordon/fancy-gol/actions/runs/48645331152) |
+| 2026-12-10T20:57:05.026Z | `e2e-nonflake` | green | `main` | schedule | [48645331152](https://github.com/zjgordon/fancy-gol/actions/runs/48645331152) |
 | 2026-12-09T19:01:47.649Z | `visual-nonflake` | green | `main` | schedule | [48380419683](https://github.com/zjgordon/fancy-gol/actions/runs/48380419683) |
 | 2026-12-09T19:01:40.179Z | `e2e-nonflake` | green | `main` | schedule | [48380419683](https://github.com/zjgordon/fancy-gol/actions/runs/48380419683) |
 | 2026-12-08T16:48:33.911Z | `visual-nonflake` | green | `main` | schedule | [48109973362](https://github.com/zjgordon/fancy-gol/actions/runs/48109973362) |
@@ -71,5 +73,3 @@ Phase-branch dispatch samples prove the mechanism; they do not count toward the 
 | 2026-11-16T13:43:21.487Z | `e2e-nonflake` | green | `main` | schedule | [43878117820](https://github.com/zjgordon/fancy-gol/actions/runs/43878117820) |
 | 2026-11-15T12:47:46.291Z | `visual-nonflake` | green | `main` | schedule | [43715462599](https://github.com/zjgordon/fancy-gol/actions/runs/43715462599) |
 | 2026-11-15T12:47:38.794Z | `e2e-nonflake` | green | `main` | schedule | [43715462599](https://github.com/zjgordon/fancy-gol/actions/runs/43715462599) |
-| 2026-11-14T12:15:21.178Z | `visual-nonflake` | green | `main` | schedule | [43593733739](https://github.com/zjgordon/fancy-gol/actions/runs/43593733739) |
-| 2026-11-14T12:15:14.680Z | `e2e-nonflake` | green | `main` | schedule | [43593733739](https://github.com/zjgordon/fancy-gol/actions/runs/43593733739) |
