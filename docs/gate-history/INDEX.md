@@ -16,13 +16,15 @@ Phase-branch dispatch samples prove the mechanism; they do not count toward the 
 
 | record-id | official (main) | all-branches | last official |
 |---|---:|---:|---|
-| `e2e-nonflake` | 91 | 92 | green 2026-12-16 |
-| `visual-nonflake` | 91 | 92 | green 2026-12-16 |
+| `e2e-nonflake` | 92 | 93 | green 2026-12-16 |
+| `visual-nonflake` | 92 | 93 | green 2026-12-16 |
 
 ## Log (newest first)
 
 | at | id | ok | branch | event | run |
 |---|---|---|---|---|---|
+| 2026-12-16T16:01:53.824Z | `visual-nonflake` | green | `main` | schedule | [49839922399](https://github.com/zjgordon/fancy-gol/actions/runs/49839922399) |
+| 2026-12-16T16:01:45.647Z | `e2e-nonflake` | green | `main` | schedule | [49839922399](https://github.com/zjgordon/fancy-gol/actions/runs/49839922399) |
 | 2026-12-16T01:16:59.132Z | `visual-nonflake` | green | `main` | schedule | [49690910115](https://github.com/zjgordon/fancy-gol/actions/runs/49690910115) |
 | 2026-12-16T01:16:50.801Z | `e2e-nonflake` | green | `main` | schedule | [49690910115](https://github.com/zjgordon/fancy-gol/actions/runs/49690910115) |
 | 2026-12-14T22:45:48.946Z | `visual-nonflake` | green | `main` | schedule | [49411722815](https://github.com/zjgordon/fancy-gol/actions/runs/49411722815) |
@@ -71,5 +73,3 @@ Phase-branch dispatch samples prove the mechanism; they do not count toward the 
 | 2026-11-22T13:25:02.556Z | `e2e-nonflake` | green | `main` | schedule | [45027186644](https://github.com/zjgordon/fancy-gol/actions/runs/45027186644) |
 | 2026-11-21T13:31:37.523Z | `visual-nonflake` | green | `main` | schedule | [44909100277](https://github.com/zjgordon/fancy-gol/actions/runs/44909100277) |
 | 2026-11-21T13:31:30.406Z | `e2e-nonflake` | green | `main` | schedule | [44909100277](https://github.com/zjgordon/fancy-gol/actions/runs/44909100277) |
-| 2026-11-20T14:05:13.246Z | `visual-nonflake` | green | `main` | schedule | [44749722362](https://github.com/zjgordon/fancy-gol/actions/runs/44749722362) |
-| 2026-11-20T14:05:05.484Z | `e2e-nonflake` | green | `main` | schedule | [44749722362](https://github.com/zjgordon/fancy-gol/actions/runs/44749722362) |
